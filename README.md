@@ -1,10 +1,14 @@
 # ⚡ Fused FP8 MoE Kernels for NVIDIA Blackwell (B200)
 **Submission for MLSys 2026 NVIDIA Track: FlashInfer-Bench Contest** 
 
-![Hardware](https://img.shields.io/badge/Hardware-NVIDIA_B200_(192GB)-76B900?style=flat-square&logo=nvidia)
-![Framework](https://img.shields.io/badge/Framework-OpenAI_Triton-blue?style=flat-square)
-![Precision](https://img.shields.io/badge/Precision-FP8_(E4M3)-red?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Contest_Ready-success?style=flat-square)
+<div align="center">
+
+![Hardware](https://img.shields.io/badge/Hardware-NVIDIA_B200-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Framework](https://img.shields.io/badge/Framework-OpenAI_Triton-00A67E?style=for-the-badge&logo=openai&logoColor=white)
+![Precision](https://img.shields.io/badge/Precision-FP8_(E4M3)-FF4B4B?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Contest_Ready-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 
 ## 📖 Abstract
 As Large Language Models scale, Mixture-of-Experts (MoE) architectures have become the standard. However, MoE inference introduces severe memory bottlenecks due to token routing, scatter-gather operations, and quantization overheads. 
@@ -72,3 +76,4 @@ fused-moe-benchmark/
 ├── tests/                 # Correctness testing (Triton vs PyTorch numerics)
 ├── pyproject.toml         # Build system dependencies
 └── modal_app.py           # Cloud deployment script for B200 access
+
