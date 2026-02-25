@@ -1,9 +1,7 @@
-# modal_app.py
 import modal
 import sys
 import os
 
-# Ye version sabse reliable hai
 image = (
     modal.Image.debian_slim()
     .pip_install("torch", "triton", "numpy")

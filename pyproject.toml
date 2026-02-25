@@ -3,7 +3,7 @@ name = "moe-fused-benchmark"
 version = "0.1.0"
 description = "Blazing fast fused MoE kernel with Triton for NVIDIA B200 GPUs"
 requires-python = ">=3.10"
-dependencies = [
+dependencies = [ 
     "torch>=2.5.0",
     "triton",
     "modal>=0.70",

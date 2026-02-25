@@ -1,4 +1,4 @@
-import torch
+import torch 
 import triton
 import triton.language as tl
 
@@ -25,8 +25,7 @@ def quantize_fp8(x):
     _quant_kernel[grid](x, y, scale_gpu, n_elements, BLOCK_SIZE=BLOCK_SIZE)
     return y, scale
 
-# ====================== 2. SCATTER ADD KERNEL (THE MISSING PIECE) ======================
-# Ye function sabse upar hona chahiye taaki Python isse pehchan sake
+# ====================== 2. SCATTER ADD KERNEL ======================
 
 @triton.jit
 def _scatter_add_kernel(
@@ -80,8 +79,6 @@ def fast_scatter_add(out, source, indices):
     )
 
 # ====================== 3. COMPUTE KERNELS (BF16 & FP8) ======================
-# (Tere purane kernels same rahenge, bas copy paste kar raha hu structure maintain karne ke liye)
-
 @triton.jit
 def gemm_bias_relu_bf16_kernel(x_ptr, w1_ptr, b1_ptr, hidden_ptr, M, K, N, stride_xm, stride_xk, stride_w1n, stride_w1k, stride_hm, stride_hn, BLOCK_M: tl.constexpr, BLOCK_N: tl.constexpr, BLOCK_K: tl.constexpr):
     pid_m = tl.program_id(0); pid_n = tl.program_id(1)

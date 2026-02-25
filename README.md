@@ -1,5 +1,5 @@
 # ⚡ Fused FP8 MoE Kernels for NVIDIA Blackwell (B200)
-**Submission for MLSys 2026 NVIDIA Track: FlashInfer-Bench Contest**
+**Submission for MLSys 2026 NVIDIA Track: FlashInfer-Bench Contest** 
 
 ![Hardware](https://img.shields.io/badge/Hardware-NVIDIA_B200_(192GB)-76B900?style=flat-square&logo=nvidia)
 ![Framework](https://img.shields.io/badge/Framework-OpenAI_Triton-blue?style=flat-square)
